@@ -1,0 +1,14 @@
+# Python Cache and Virtual Environments
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# Streamlit specific folders
+.streamlit/
+
+# Ignore all CSV Data Files (Crucial for data privacy!)
+*.csv
+*.CSV
+*.xlsx
